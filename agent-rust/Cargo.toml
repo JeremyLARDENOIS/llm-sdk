@@ -30,7 +30,7 @@ async-stream = "0.3.6"
 base64 = "0.22"
 futures = "0.3"
 llm-sdk-rs = { version = "0.2", path = "../sdk-rust" }
-opentelemetry = "0.30"
+opentelemetry = "0.31"
 rmcp = { version = "0.7", features = [
   "client",
   "transport-child-process",
