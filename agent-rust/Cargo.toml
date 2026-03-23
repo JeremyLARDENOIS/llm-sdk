@@ -31,7 +31,7 @@ base64 = "0.22"
 futures = "0.3"
 llm-sdk-rs = { version = "0.2", path = "../sdk-rust" }
 opentelemetry = "0.30"
-rmcp = { version = "0.7", features = [
+rmcp = { version = "0.8", features = [
   "client",
   "transport-child-process",
   "transport-streamable-http-client-reqwest",
